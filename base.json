@@ -1,0 +1,13 @@
+{
+    "name":"UPI-fraudulent detection",
+    "description":"still the beggining",
+    "language":"python",
+    "app":{},
+    "data":{},
+    "src":{},
+    "input_schema": {},
+    "output_schema":{},
+
+    "error_schema":{}
+
+}
