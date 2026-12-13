@@ -1,0 +1,68 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PaySim Dataset Row",
+  "description": "Validates one transaction record from the PaySim dataset.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "step",
+    "type",
+    "amount",
+    "nameOrig",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "nameDest",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "isFraud",
+    "isFlaggedFraud"
+  ],
+  "properties": {
+    "step": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 743
+    },
+    "type": {
+      "type": "string",
+      "enum": ["CASH_IN", "CASH_OUT", "DEBIT", "PAYMENT", "TRANSFER"]
+    },
+    "amount": {
+      "type": "number",
+      "minimum": 0
+    },
+    "nameOrig": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oldbalanceOrg": {
+      "type": "number",
+      "minimum": 0
+    },
+    "newbalanceOrig": {
+      "type": "number",
+      "minimum": 0
+    },
+    "nameDest": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oldbalanceDest": {
+      "type": "number",
+      "minimum": 0
+    },
+    "newbalanceDest": {
+      "type": "number",
+      "minimum": 0
+    },
+    "isFraud": {
+      "type": "integer",
+      "enum": [0, 1]
+    },
+    "isFlaggedFraud": {
+      "type": "integer",
+      "enum": [0, 1]
+    }
+  }
+}

@@ -1,13 +1,22 @@
+
 {
-    "name":"UPI-fraudulent detection",
-    "description":"still the beggining",
-    "language":"python",
-    "app":{},
-    "data":{},
-    "src":{},
-    "input_schema": {},
-    "output_schema":{},
-
-    "error_schema":{}
-
+    "name": "UPI Fraud Detection",
+    "version": "1.0.0",
+    "description": "Pre-transaction UPI fraud detection system",
+    "language": "Python",
+    "app": {
+        "entry_point": "app/main.py"
+    },
+    "data": {
+        "raw": "data/raw",
+        "processed": "data/processed"
+    },
+    "model": {
+        "directory": "model"
+    },
+    "schemas": {
+        "input": "schemas/input_schema.json",
+        "output": "schemas/output_schema.json",
+        "error": "schemas/error_schema.json"
+    }
 }

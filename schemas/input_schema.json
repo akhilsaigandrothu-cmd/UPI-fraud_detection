@@ -1,0 +1,34 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fraud Prediction Input",
+  "description": "Pre-transaction features supplied to the fraud prediction model.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "step",
+    "type",
+    "amount"
+  ],
+  "properties": {
+    "step": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 743
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "CASH_IN",
+        "CASH_OUT",
+        "DEBIT",
+        "PAYMENT",
+        "TRANSFER"
+      ]
+    },
+    "amount": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    }
+  }
+}
